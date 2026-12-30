@@ -1,4 +1,4 @@
-![Артур Аракелян — Frontend Developer · React, TypeScript, Next.js](./assets/profile-cover.svg?v=2)
+![Артур Аракелян — Frontend Developer · React, TypeScript, Next.js](https://github.com/ArakelanArtur/ArakelanArtur/raw/735ae9de246cb4658405a9f6cae129dde8e2e54a/assets/profile-cover.svg)
 
 [Обсудить проект в Telegram](https://t.me/Arakellllll)　·　[Написать на почту](mailto:artur.arakelan.nvrsk@gmail.com)
 
