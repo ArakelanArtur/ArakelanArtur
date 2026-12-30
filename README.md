@@ -2,7 +2,7 @@
 
 Создаю сайты и веб-приложения для малого бизнеса. Разрабатываю интерфейсы для клиентов и сотрудников — от формы бронирования до панели управления заказами.
 
-[Telegram](https://t.me/ArturArakelan) · [Написать на почту](mailto:artur.arakelan.nvrsk@gmail.com)
+[Telegram](https://t.me/Arakellllll) · [Написать на почту](mailto:artur.arakelan.nvrsk@gmail.com)
 
 ## Избранные проекты
 
