@@ -1,6 +1,6 @@
-![Артур Аракелян — Frontend Developer · React, TypeScript, Next.js](./assets/profile-cover.svg)
+![Артур Аракелян — Frontend Developer · React, TypeScript, Next.js](./assets/profile-cover.svg?v=2)
 
-[Обсудить проект в Telegram](https://t.me/Arakellllll)　·　[Написать на почту](mailto:artur.arakelan.nvrsk@gmail.com)　·　[Демо Nutri Trade ↗](https://arakelan-artur-first-project-softle.vercel.app/)
+[Обсудить проект в Telegram](https://t.me/Arakellllll)　·　[Написать на почту](mailto:artur.arakelan.nvrsk@gmail.com)
 
 ## Избранные работы
 
