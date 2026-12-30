@@ -1,47 +1,33 @@
-## 👤Обо мне 
-Я — студент разработчик, работающий с веб-технологиями и мобильными приложениями. Постоянно учусь новому и практикуюсь в создании удобных инструментов.
+![Артур Аракелян — Frontend Developer · React, TypeScript, Next.js](./assets/profile-cover.svg)
 
----
+Создаю сайты и веб-приложения для малого бизнеса. Разрабатываю интерфейсы для клиентов и сотрудников — от формы бронирования до панели управления заказами.
 
-### 🛠 Мой стек технологий:
+[Telegram](https://t.me/ArturArakelan) · [Написать на почту](mailto:artur.arakelan.nvrsk@gmail.com)
 
-| Технология | Инструменты и навыки |
-| :--- | :--- |
-| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="35"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="35"/> | **Frontend** — HTML5 и CSS3 (Верстка адаптивных интерфейсов) |
-| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="35"/> | **JavaScript** — Интерактивность и логика на стороне клиента |
-| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="35"/> | **C#** — Разработка приложений на языке C# в среде .NET |
-| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" width="35"/> | **Kotlin** — Создание мобильных приложений под Android |
-| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/visualstudio/visualstudio-plain.svg" width="35"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="35"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/androidstudio/androidstudio-original.svg" width="35"/> | **Инструменты** — Visual Studio, VS Code, Android Studio |
+## Избранные проекты
 
----
+### [London Route Transfers](https://github.com/ArakelanArtur/LONDON-ROUTE-TRANSFERS)
 
-# 🚀 Мои проекты:
+Сайт для бронирования трансферов на русском и английском языках. Для пассажира — форма бронирования с проверкой данных, для менеджера — отдельная страница работы с заявками.
 
-## 1. 📝 Сайт-анкета
-Проект для сбора и обработки данных пользователя через веб-формы.
-* **Стек:** HTML, CSS, JavaScript.
-* [Посмотреть код](https://github.com/ArakelanArtur/web-site-anketa.git)
+**Next.js · React · TypeScript · Tailwind CSS · NestJS**
 
-## 2. 📓 Сайт для управления бизнесом 
-Веб-приложение, позволяющее создавать, хранить и просматривать текстовые заметки.
-* **Стек:** HTML, CSS, JS.
-* [Посмотреть код](https://github.com/ArakelanArtur/FRONTEND.git)
+### [Nutri Trade](https://github.com/ArakelanArtur/ArakelanArtur-First-project-softlex)
 
-## 3. 🍕 Мобильное приложение «Заказ меню»
-Андроид-приложение для выбора блюд и формирования списка заказов.
-* **Стек:** Kotlin, Android Studio.
-* **Особенности:** Удобный интерфейс, работа со списками данных.
-* [Посмотреть код](https://github.com/ArakelanArtur/Android-Studio.git)
+Адаптивный сайт поставщика орехов и семян. Представляет ассортимент компании оптовым покупателям, торговым сетям и ресторанам.
 
-## 4. ♕ Веб сайт «Chess»
-* Веб сайт для игры в шахматы с противником на одном устройстве.
-* **Стек** Visual Studio Code, JS, HTML, CSS.
-* **Осбоености** Удобный интерфейс, раюотают без интернета.
-* [Посмотреть код](https://github.com/ArakelanArtur/Chess.git)
-* [Посмотреть сайт](https://chess-seven-orcin.vercel.app)
+**HTML · CSS · JavaScript**　[Открыть сайт ↗](https://arakelan-artur-first-project-softle.vercel.app/)
 
----
+### [Chess](https://github.com/ArakelanArtur/Chess)
 
-### 📫 Как со мной связаться:
-* **Telegram:** @ArturArakelan
-* **Email:** artur.arakelan.nvrsk@gmail.com
+Шахматы для двух игроков на одном устройстве. После загрузки можно играть без интернета.
+
+**JavaScript · HTML · CSS**　[Сыграть ↗](https://chess-seven-orcin.vercel.app/)
+
+<details>
+<summary>Ещё два учебных проекта</summary>
+
+- [Заметки](https://github.com/ArakelanArtur/FRONTEND) — создание, хранение и просмотр текстовых записей в браузере.
+- [Веб-анкета](https://github.com/ArakelanArtur/web-site-anketa) — сбор и обработка данных из формы.
+
+</details>
