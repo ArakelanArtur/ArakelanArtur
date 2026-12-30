@@ -1,40 +1,398 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="286" viewBox="0 0 1080 286">
 <title>Артур Аракелян — Frontend Developer</title>
-<defs><linearGradient id="bg"><stop stop-color="#101721"/><stop offset="1" stop-color="#163737"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#c6ffef" opacity=".19"/></pattern><clipPath id="frame"><rect width="1080" height="286" rx="22"/></clipPath></defs>
+<defs><linearGradient id="bg"><stop stop-color="#101721"/><stop offset="1" stop-color="#163737"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#c6ffef" opacity=".19"/></pattern><clipPath id="frame"><rect width="1080" height="286" rx="22"/></clipPath><radialGradient id="deep" cx="45%" cy="47%" r="54%"><stop stop-color="#0c4448"/><stop offset=".48" stop-color="#287863"/><stop offset=".67" stop-color="#58ac93"/><stop offset=".79" stop-color="#30c3a4"/><stop offset=".95" stop-color="#063c3a"/><stop offset="1" stop-color="#7debbc"/></radialGradient>
+<radialGradient id="mid" cx="45%" cy="47%" r="54%"><stop stop-color="#147462"/><stop offset=".48" stop-color="#48ad85"/><stop offset=".67" stop-color="#a2e8b2"/><stop offset=".79" stop-color="#30c3a4"/><stop offset=".95" stop-color="#063c3a"/><stop offset="1" stop-color="#7debbc"/></radialGradient>
+<radialGradient id="top" cx="45%" cy="47%" r="54%"><stop stop-color="#54be7a"/><stop offset=".48" stop-color="#b6fa81"/><stop offset=".67" stop-color="#ebffcf"/><stop offset=".79" stop-color="#30c3a4"/><stop offset=".95" stop-color="#063c3a"/><stop offset="1" stop-color="#7debbc"/></radialGradient></defs>
 <g clip-path="url(#frame)"><rect width="1080" height="286" fill="url(#bg)"/><rect x="620" width="460" height="286" fill="url(#grid)"/>
-<g fill="none" stroke="#bcfb89" stroke-width="1.45" transform="translate(867 144) rotate(-24)">
-<ellipse cx="-82.5" rx="116" ry="64" transform="rotate(-72 -82.5 0)" opacity="0.34"/>
-<ellipse cx="-77.5" rx="116" ry="64" transform="rotate(-67.5 -77.5 0)" opacity="0.36"/>
-<ellipse cx="-72.5" rx="116" ry="64" transform="rotate(-63 -72.5 0)" opacity="0.38"/>
-<ellipse cx="-67.5" rx="116" ry="64" transform="rotate(-58.5 -67.5 0)" opacity="0.39"/>
-<ellipse cx="-62.5" rx="116" ry="64" transform="rotate(-54 -62.5 0)" opacity="0.41"/>
-<ellipse cx="-57.5" rx="116" ry="64" transform="rotate(-49.5 -57.5 0)" opacity="0.43"/>
-<ellipse cx="-52.5" rx="116" ry="64" transform="rotate(-45 -52.5 0)" opacity="0.45"/>
-<ellipse cx="-47.5" rx="116" ry="64" transform="rotate(-40.5 -47.5 0)" opacity="0.47"/>
-<ellipse cx="-42.5" rx="116" ry="64" transform="rotate(-36 -42.5 0)" opacity="0.48"/>
-<ellipse cx="-37.5" rx="116" ry="64" transform="rotate(-31.5 -37.5 0)" opacity="0.50"/>
-<ellipse cx="-32.5" rx="116" ry="64" transform="rotate(-27 -32.5 0)" opacity="0.52"/>
-<ellipse cx="-27.5" rx="116" ry="64" transform="rotate(-22.5 -27.5 0)" opacity="0.54"/>
-<ellipse cx="-22.5" rx="116" ry="64" transform="rotate(-18 -22.5 0)" opacity="0.56"/>
-<ellipse cx="-17.5" rx="116" ry="64" transform="rotate(-13.5 -17.5 0)" opacity="0.57"/>
-<ellipse cx="-12.5" rx="116" ry="64" transform="rotate(-9 -12.5 0)" opacity="0.59"/>
-<ellipse cx="-7.5" rx="116" ry="64" transform="rotate(-4.5 -7.5 0)" opacity="0.61"/>
-<ellipse cx="-2.5" rx="116" ry="64" transform="rotate(0 -2.5 0)" opacity="0.63"/>
-<ellipse cx="2.5" rx="116" ry="64" transform="rotate(4.5 2.5 0)" opacity="0.65"/>
-<ellipse cx="7.5" rx="116" ry="64" transform="rotate(9 7.5 0)" opacity="0.66"/>
-<ellipse cx="12.5" rx="116" ry="64" transform="rotate(13.5 12.5 0)" opacity="0.68"/>
-<ellipse cx="17.5" rx="116" ry="64" transform="rotate(18 17.5 0)" opacity="0.70"/>
-<ellipse cx="22.5" rx="116" ry="64" transform="rotate(22.5 22.5 0)" opacity="0.72"/>
-<ellipse cx="27.5" rx="116" ry="64" transform="rotate(27 27.5 0)" opacity="0.74"/>
-<ellipse cx="32.5" rx="116" ry="64" transform="rotate(31.5 32.5 0)" opacity="0.75"/>
-<ellipse cx="37.5" rx="116" ry="64" transform="rotate(36 37.5 0)" opacity="0.77"/>
-<ellipse cx="42.5" rx="116" ry="64" transform="rotate(40.5 42.5 0)" opacity="0.79"/>
-<ellipse cx="47.5" rx="116" ry="64" transform="rotate(45 47.5 0)" opacity="0.81"/>
-<ellipse cx="52.5" rx="116" ry="64" transform="rotate(49.5 52.5 0)" opacity="0.83"/>
-<ellipse cx="57.5" rx="116" ry="64" transform="rotate(54 57.5 0)" opacity="0.84"/>
-<ellipse cx="62.5" rx="116" ry="64" transform="rotate(58.5 62.5 0)" opacity="0.86"/>
-<ellipse cx="67.5" rx="116" ry="64" transform="rotate(63 67.5 0)" opacity="0.88"/>
-<ellipse cx="72.5" rx="116" ry="64" transform="rotate(67.5 72.5 0)" opacity="0.90"/>
-<ellipse cx="77.5" rx="116" ry="64" transform="rotate(72 77.5 0)" opacity="0.92"/>
-<ellipse cx="82.5" rx="116" ry="64" transform="rotate(76.5 82.5 0)" opacity="0.93"/>
+<g transform="translate(866 149) rotate(-17)">
+<circle cx="-32" cy="62.2" r="24" fill="url(#deep)"/>
+<circle cx="68.5" cy="-4.9" r="24" fill="url(#deep)"/>
+<circle cx="69.9" cy="-3.4" r="24" fill="url(#deep)"/>
+<circle cx="-38.5" cy="-56.9" r="24" fill="url(#deep)"/>
+<circle cx="-37.9" cy="-58.8" r="24" fill="url(#deep)"/>
+<circle cx="-30" cy="61.7" r="24" fill="url(#deep)"/>
+<circle cx="67" cy="-6.3" r="24" fill="url(#deep)"/>
+<circle cx="71.3" cy="-1.9" r="24" fill="url(#deep)"/>
+<circle cx="-39" cy="-54.8" r="24" fill="url(#deep)"/>
+<circle cx="-37.3" cy="-60.8" r="24" fill="url(#deep)"/>
+<circle cx="-28" cy="61.2" r="24" fill="url(#deep)"/>
+<circle cx="-34" cy="62.7" r="24" fill="url(#deep)"/>
+<circle cx="-36.6" cy="-62.7" r="24" fill="url(#deep)"/>
+<circle cx="-36" cy="63" r="24" fill="url(#deep)"/>
+<circle cx="65.4" cy="-7.8" r="24" fill="url(#deep)"/>
+<circle cx="72.6" cy="-0.4" r="24" fill="url(#deep)"/>
+<circle cx="-26" cy="60.6" r="24" fill="url(#deep)"/>
+<circle cx="-39.4" cy="-52.8" r="24" fill="url(#deep)"/>
+<circle cx="73.8" cy="1.2" r="24" fill="url(#deep)"/>
+<circle cx="-39.9" cy="-50.7" r="24" fill="url(#deep)"/>
+<circle cx="63.8" cy="-9.2" r="24" fill="url(#deep)"/>
+<circle cx="-35.9" cy="-64.5" r="24" fill="url(#deep)"/>
+<circle cx="-37.9" cy="63.4" r="24" fill="url(#deep)"/>
+<circle cx="-24" cy="59.9" r="24" fill="url(#deep)"/>
+<circle cx="-39.9" cy="63.6" r="24" fill="url(#deep)"/>
+<circle cx="-40.2" cy="-48.6" r="24" fill="url(#deep)"/>
+<circle cx="62.2" cy="-10.5" r="24" fill="url(#deep)"/>
+<circle cx="75" cy="2.7" r="24" fill="url(#deep)"/>
+<circle cx="-22" cy="59.1" r="24" fill="url(#deep)"/>
+<circle cx="-35.1" cy="-66.3" r="24" fill="url(#deep)"/>
+<circle cx="-41.8" cy="63.8" r="24" fill="url(#deep)"/>
+<circle cx="-34.3" cy="-68.1" r="24" fill="url(#deep)"/>
+<circle cx="60.5" cy="-11.9" r="24" fill="url(#deep)"/>
+<circle cx="76.1" cy="4.3" r="24" fill="url(#deep)"/>
+<circle cx="-19.9" cy="58.3" r="24" fill="url(#deep)"/>
+<circle cx="-40.5" cy="-46.4" r="24" fill="url(#deep)"/>
+<circle cx="-43.7" cy="63.9" r="24" fill="url(#deep)"/>
+<circle cx="77.2" cy="5.9" r="24" fill="url(#deep)"/>
+<circle cx="-33.5" cy="-69.8" r="24" fill="url(#deep)"/>
+<circle cx="58.7" cy="-13.2" r="24" fill="url(#deep)"/>
+<circle cx="-40.7" cy="-44.2" r="24" fill="url(#deep)"/>
+<circle cx="-17.9" cy="57.4" r="24" fill="url(#deep)"/>
+<circle cx="-15.9" cy="56.5" r="24" fill="url(#deep)"/>
+<circle cx="56.9" cy="-14.4" r="24" fill="url(#deep)"/>
+<circle cx="78.2" cy="7.5" r="24" fill="url(#deep)"/>
+<circle cx="-32.6" cy="-71.5" r="24" fill="url(#deep)"/>
+<circle cx="-40.9" cy="-42" r="24" fill="url(#deep)"/>
+<circle cx="-45.6" cy="63.9" r="24" fill="url(#deep)"/>
+<circle cx="79.1" cy="9.2" r="24" fill="url(#deep)"/>
+<circle cx="-47.5" cy="63.9" r="24" fill="url(#deep)"/>
+<circle cx="55" cy="-15.7" r="24" fill="url(#deep)"/>
+<circle cx="-31.6" cy="-73.1" r="24" fill="url(#deep)"/>
+<circle cx="-41.1" cy="-39.8" r="24" fill="url(#deep)"/>
+<circle cx="-13.9" cy="55.5" r="24" fill="url(#deep)"/>
+<circle cx="-49.3" cy="63.8" r="24" fill="url(#deep)"/>
+<circle cx="-41.1" cy="-37.5" r="24" fill="url(#deep)"/>
+<circle cx="-12" cy="54.4" r="24" fill="url(#deep)"/>
+<circle cx="80" cy="10.8" r="24" fill="url(#deep)"/>
+<circle cx="-30.6" cy="-74.6" r="24" fill="url(#deep)"/>
+<circle cx="53.1" cy="-16.8" r="24" fill="url(#deep)"/>
+<circle cx="-51.1" cy="63.7" r="24" fill="url(#deep)"/>
+<circle cx="-29.6" cy="-76.1" r="24" fill="url(#deep)"/>
+<circle cx="80.7" cy="12.4" r="24" fill="url(#deep)"/>
+<circle cx="51.1" cy="-18" r="24" fill="url(#deep)"/>
+<circle cx="-41.1" cy="-35.3" r="24" fill="url(#deep)"/>
+<circle cx="-10" cy="53.3" r="24" fill="url(#deep)"/>
+<circle cx="-52.9" cy="63.5" r="24" fill="url(#deep)"/>
+<circle cx="-28.5" cy="-77.6" r="24" fill="url(#deep)"/>
+<circle cx="81.5" cy="14.1" r="24" fill="url(#deep)"/>
+<circle cx="49.1" cy="-19.1" r="24" fill="url(#deep)"/>
+<circle cx="-41.1" cy="-33" r="24" fill="url(#deep)"/>
+<circle cx="-8" cy="52.1" r="24" fill="url(#deep)"/>
+<circle cx="-27.4" cy="-79" r="24" fill="url(#deep)"/>
+<circle cx="-41" cy="-30.7" r="24" fill="url(#deep)"/>
+<circle cx="82.1" cy="15.7" r="24" fill="url(#deep)"/>
+<circle cx="47.1" cy="-20.2" r="24" fill="url(#deep)"/>
+<circle cx="-54.7" cy="63.2" r="24" fill="url(#deep)"/>
+<circle cx="-6.1" cy="50.8" r="24" fill="url(#deep)"/>
+<circle cx="-26.3" cy="-80.3" r="24" fill="url(#deep)"/>
+<circle cx="82.7" cy="17.4" r="24" fill="url(#deep)"/>
+<circle cx="-4.1" cy="49.5" r="24" fill="url(#deep)"/>
+<circle cx="45" cy="-21.2" r="24" fill="url(#deep)"/>
+<circle cx="-40.8" cy="-28.4" r="24" fill="url(#deep)"/>
+<circle cx="-56.4" cy="62.9" r="24" fill="url(#deep)"/>
+<circle cx="-40.6" cy="-26" r="24" fill="url(#deep)"/>
+<circle cx="42.8" cy="-22.2" r="24" fill="url(#deep)"/>
+<circle cx="83.2" cy="19" r="24" fill="url(#deep)"/>
+<circle cx="-58.1" cy="62.5" r="24" fill="url(#deep)"/>
+<circle cx="-25.1" cy="-81.6" r="24" fill="url(#deep)"/>
+<circle cx="-2.2" cy="48.2" r="24" fill="url(#deep)"/>
+<circle cx="-59.7" cy="62.1" r="24" fill="url(#deep)"/>
+<circle cx="83.6" cy="20.7" r="24" fill="url(#deep)"/>
+<circle cx="-40.3" cy="-23.7" r="24" fill="url(#deep)"/>
+<circle cx="40.7" cy="-23.1" r="24" fill="url(#deep)"/>
+<circle cx="-0.3" cy="46.8" r="24" fill="url(#deep)"/>
+<circle cx="-23.9" cy="-82.8" r="24" fill="url(#deep)"/>
+<circle cx="-61.3" cy="61.6" r="24" fill="url(#deep)"/>
+<circle cx="-22.7" cy="-83.9" r="24" fill="url(#deep)"/>
+<circle cx="84" cy="22.3" r="24" fill="url(#deep)"/>
+<circle cx="38.5" cy="-24" r="24" fill="url(#deep)"/>
+<circle cx="1.5" cy="45.3" r="24" fill="url(#deep)"/>
+<circle cx="-40" cy="-21.3" r="24" fill="url(#deep)"/>
+<circle cx="-62.9" cy="61" r="24" fill="url(#deep)"/>
+<circle cx="-21.4" cy="-85" r="24" fill="url(#deep)"/>
+<circle cx="36.2" cy="-24.8" r="24" fill="url(#deep)"/>
+<circle cx="84.3" cy="24" r="24" fill="url(#deep)"/>
+<circle cx="-39.6" cy="-19" r="24" fill="url(#deep)"/>
+<circle cx="3.4" cy="43.8" r="24" fill="url(#deep)"/>
+<circle cx="-20.1" cy="-86" r="24" fill="url(#deep)"/>
+<circle cx="84.5" cy="25.6" r="24" fill="url(#deep)"/>
+<circle cx="34" cy="-25.6" r="24" fill="url(#deep)"/>
+<circle cx="-39.1" cy="-16.6" r="24" fill="url(#deep)"/>
+<circle cx="-64.4" cy="60.4" r="24" fill="url(#deep)"/>
+<circle cx="5.2" cy="42.2" r="24" fill="url(#deep)"/>
+<circle cx="-65.9" cy="59.7" r="24" fill="url(#deep)"/>
+<circle cx="-18.8" cy="-87" r="24" fill="url(#deep)"/>
+<circle cx="84.7" cy="27.2" r="24" fill="url(#deep)"/>
+<circle cx="31.7" cy="-26.3" r="24" fill="url(#deep)"/>
+<circle cx="-38.6" cy="-14.3" r="24" fill="url(#deep)"/>
+<circle cx="7" cy="40.6" r="24" fill="url(#deep)"/>
+<circle cx="-67.4" cy="59" r="24" fill="url(#deep)"/>
+<circle cx="8.7" cy="38.9" r="24" fill="url(#deep)"/>
+<circle cx="-17.4" cy="-87.8" r="24" fill="url(#deep)"/>
+<circle cx="29.3" cy="-27" r="24" fill="url(#deep)"/>
+<circle cx="84.8" cy="28.8" r="24" fill="url(#deep)"/>
+<circle cx="-38.1" cy="-11.9" r="24" fill="url(#deep)"/>
+<circle cx="-68.8" cy="58.2" r="24" fill="url(#deep)"/>
+<circle cx="-16.1" cy="-88.7" r="24" fill="url(#deep)"/>
+<circle cx="27" cy="-27.6" r="24" fill="url(#deep)"/>
+<circle cx="84.8" cy="30.4" r="24" fill="url(#deep)"/>
+<circle cx="-37.4" cy="-9.6" r="24" fill="url(#deep)"/>
+<circle cx="10.4" cy="37.2" r="24" fill="url(#deep)"/>
+<circle cx="-14.7" cy="-89.4" r="24" fill="url(#mid)"/>
+<circle cx="-70.1" cy="57.4" r="24" fill="url(#mid)"/>
+<circle cx="24.6" cy="-28.2" r="24" fill="url(#mid)"/>
+<circle cx="84.8" cy="32" r="24" fill="url(#mid)"/>
+<circle cx="-36.7" cy="-7.2" r="24" fill="url(#mid)"/>
+<circle cx="12.1" cy="35.4" r="24" fill="url(#mid)"/>
+<circle cx="-13.2" cy="-90.1" r="24" fill="url(#mid)"/>
+<circle cx="84.6" cy="33.6" r="24" fill="url(#mid)"/>
+<circle cx="-71.4" cy="56.5" r="24" fill="url(#mid)"/>
+<circle cx="22.2" cy="-28.7" r="24" fill="url(#mid)"/>
+<circle cx="-36" cy="-4.9" r="24" fill="url(#mid)"/>
+<circle cx="13.8" cy="33.6" r="24" fill="url(#mid)"/>
+<circle cx="15.4" cy="31.7" r="24" fill="url(#mid)"/>
+<circle cx="84.5" cy="35.1" r="24" fill="url(#mid)"/>
+<circle cx="19.8" cy="-29.2" r="24" fill="url(#mid)"/>
+<circle cx="-35.2" cy="-2.5" r="24" fill="url(#mid)"/>
+<circle cx="-11.8" cy="-90.7" r="24" fill="url(#mid)"/>
+<circle cx="-72.6" cy="55.6" r="24" fill="url(#mid)"/>
+<circle cx="84.2" cy="36.6" r="24" fill="url(#mid)"/>
+<circle cx="17.4" cy="-29.6" r="24" fill="url(#mid)"/>
+<circle cx="-73.8" cy="54.6" r="24" fill="url(#mid)"/>
+<circle cx="-10.4" cy="-91.2" r="24" fill="url(#mid)"/>
+<circle cx="-34.3" cy="-0.2" r="24" fill="url(#mid)"/>
+<circle cx="17" cy="29.8" r="24" fill="url(#mid)"/>
+<circle cx="-75" cy="53.6" r="24" fill="url(#mid)"/>
+<circle cx="-33.4" cy="2.1" r="24" fill="url(#mid)"/>
+<circle cx="18.5" cy="27.9" r="24" fill="url(#mid)"/>
+<circle cx="83.9" cy="38.1" r="24" fill="url(#mid)"/>
+<circle cx="14.9" cy="-30" r="24" fill="url(#mid)"/>
+<circle cx="-8.9" cy="-91.7" r="24" fill="url(#mid)"/>
+<circle cx="-76" cy="52.5" r="24" fill="url(#mid)"/>
+<circle cx="-7.5" cy="-92.1" r="24" fill="url(#mid)"/>
+<circle cx="83.5" cy="39.6" r="24" fill="url(#mid)"/>
+<circle cx="20" cy="25.9" r="24" fill="url(#mid)"/>
+<circle cx="12.4" cy="-30.3" r="24" fill="url(#mid)"/>
+<circle cx="-32.5" cy="4.4" r="24" fill="url(#mid)"/>
+<circle cx="-77.1" cy="51.4" r="24" fill="url(#mid)"/>
+<circle cx="-6" cy="-92.4" r="24" fill="url(#mid)"/>
+<circle cx="-31.4" cy="6.6" r="24" fill="url(#mid)"/>
+<circle cx="21.5" cy="23.9" r="24" fill="url(#mid)"/>
+<circle cx="10" cy="-30.6" r="24" fill="url(#mid)"/>
+<circle cx="83" cy="41" r="24" fill="url(#mid)"/>
+<circle cx="-4.5" cy="-92.7" r="24" fill="url(#mid)"/>
+<circle cx="-30.4" cy="8.9" r="24" fill="url(#mid)"/>
+<circle cx="82.5" cy="42.5" r="24" fill="url(#mid)"/>
+<circle cx="7.5" cy="-30.7" r="24" fill="url(#mid)"/>
+<circle cx="-78" cy="50.2" r="24" fill="url(#mid)"/>
+<circle cx="22.9" cy="21.9" r="24" fill="url(#mid)"/>
+<circle cx="-78.9" cy="49" r="24" fill="url(#mid)"/>
+<circle cx="-3" cy="-92.9" r="24" fill="url(#mid)"/>
+<circle cx="81.9" cy="43.8" r="24" fill="url(#mid)"/>
+<circle cx="-29.2" cy="11.1" r="24" fill="url(#mid)"/>
+<circle cx="5" cy="-30.9" r="24" fill="url(#mid)"/>
+<circle cx="24.3" cy="19.8" r="24" fill="url(#mid)"/>
+<circle cx="-79.8" cy="47.8" r="24" fill="url(#mid)"/>
+<circle cx="-1.5" cy="-93" r="24" fill="url(#mid)"/>
+<circle cx="81.3" cy="45.2" r="24" fill="url(#mid)"/>
+<circle cx="2.5" cy="-31" r="24" fill="url(#mid)"/>
+<circle cx="-28.1" cy="13.3" r="24" fill="url(#mid)"/>
+<circle cx="25.6" cy="17.6" r="24" fill="url(#mid)"/>
+<circle cx="-80.5" cy="46.5" r="24" fill="url(#mid)"/>
+<circle cx="0" cy="-93" r="24" fill="url(#mid)"/>
+<circle cx="80.5" cy="46.5" r="24" fill="url(#mid)"/>
+<circle cx="0" cy="-31" r="24" fill="url(#top)"/>
+<circle cx="-26.8" cy="15.5" r="24" fill="url(#top)"/>
+<circle cx="26.8" cy="15.5" r="24" fill="url(#top)"/>
+<circle cx="1.5" cy="-93" r="24" fill="url(#top)"/>
+<circle cx="-2.5" cy="-31" r="24" fill="url(#top)"/>
+<circle cx="-81.3" cy="45.2" r="24" fill="url(#top)"/>
+<circle cx="79.8" cy="47.8" r="24" fill="url(#top)"/>
+<circle cx="-25.6" cy="17.6" r="24" fill="url(#top)"/>
+<circle cx="28.1" cy="13.3" r="24" fill="url(#top)"/>
+<circle cx="-81.9" cy="43.8" r="24" fill="url(#top)"/>
+<circle cx="3" cy="-92.9" r="24" fill="url(#top)"/>
+<circle cx="78.9" cy="49" r="24" fill="url(#top)"/>
+<circle cx="-24.3" cy="19.8" r="24" fill="url(#top)"/>
+<circle cx="29.2" cy="11.1" r="24" fill="url(#top)"/>
+<circle cx="-5" cy="-30.9" r="24" fill="url(#top)"/>
+<circle cx="-82.5" cy="42.5" r="24" fill="url(#top)"/>
+<circle cx="-7.5" cy="-30.7" r="24" fill="url(#top)"/>
+<circle cx="-22.9" cy="21.9" r="24" fill="url(#top)"/>
+<circle cx="4.5" cy="-92.7" r="24" fill="url(#top)"/>
+<circle cx="78" cy="50.2" r="24" fill="url(#top)"/>
+<circle cx="30.4" cy="8.9" r="24" fill="url(#top)"/>
+<circle cx="-83" cy="41" r="24" fill="url(#top)"/>
+<circle cx="77.1" cy="51.4" r="24" fill="url(#top)"/>
+<circle cx="6" cy="-92.4" r="24" fill="url(#top)"/>
+<circle cx="-21.5" cy="23.9" r="24" fill="url(#top)"/>
+<circle cx="31.4" cy="6.6" r="24" fill="url(#top)"/>
+<circle cx="-10" cy="-30.6" r="24" fill="url(#top)"/>
+<circle cx="-83.5" cy="39.6" r="24" fill="url(#top)"/>
+<circle cx="32.5" cy="4.4" r="24" fill="url(#top)"/>
+<circle cx="-12.4" cy="-30.3" r="24" fill="url(#top)"/>
+<circle cx="76" cy="52.5" r="24" fill="url(#top)"/>
+<circle cx="7.5" cy="-92.1" r="24" fill="url(#top)"/>
+<circle cx="-20" cy="25.9" r="24" fill="url(#top)"/>
+<circle cx="-83.9" cy="38.1" r="24" fill="url(#top)"/>
+<circle cx="33.4" cy="2.1" r="24" fill="url(#top)"/>
+<circle cx="75" cy="53.6" r="24" fill="url(#top)"/>
+<circle cx="-18.5" cy="27.9" r="24" fill="url(#top)"/>
+<circle cx="8.9" cy="-91.7" r="24" fill="url(#top)"/>
+<circle cx="-14.9" cy="-30" r="24" fill="url(#top)"/>
+<circle cx="10.4" cy="-91.2" r="24" fill="url(#top)"/>
+<circle cx="34.3" cy="-0.2" r="24" fill="url(#top)"/>
+<circle cx="73.8" cy="54.6" r="24" fill="url(#top)"/>
+<circle cx="-17" cy="29.8" r="24" fill="url(#top)"/>
+<circle cx="-84.2" cy="36.6" r="24" fill="url(#top)"/>
+<circle cx="-17.4" cy="-29.6" r="24" fill="url(#top)"/>
+<circle cx="11.8" cy="-90.7" r="24" fill="url(#top)"/>
+<circle cx="-15.4" cy="31.7" r="24" fill="url(#top)"/>
+<circle cx="72.6" cy="55.6" r="24" fill="url(#top)"/>
+<circle cx="-84.5" cy="35.1" r="24" fill="url(#top)"/>
+<circle cx="35.2" cy="-2.5" r="24" fill="url(#top)"/>
+<circle cx="-19.8" cy="-29.2" r="24" fill="url(#top)"/>
+<circle cx="13.2" cy="-90.1" r="24" fill="url(#top)"/>
+<circle cx="-13.8" cy="33.6" r="24" fill="url(#top)"/>
+<circle cx="36" cy="-4.9" r="24" fill="url(#top)"/>
+<circle cx="71.4" cy="56.5" r="24" fill="url(#top)"/>
+<circle cx="-84.6" cy="33.6" r="24" fill="url(#top)"/>
+<circle cx="-22.2" cy="-28.7" r="24" fill="url(#top)"/>
+<circle cx="-84.8" cy="32" r="24" fill="url(#top)"/>
+<circle cx="14.7" cy="-89.4" r="24" fill="url(#top)"/>
+<circle cx="70.1" cy="57.4" r="24" fill="url(#top)"/>
+<circle cx="-12.1" cy="35.4" r="24" fill="url(#top)"/>
+<circle cx="36.7" cy="-7.2" r="24" fill="url(#top)"/>
+<circle cx="-24.6" cy="-28.2" r="24" fill="url(#top)"/>
+<circle cx="-84.8" cy="30.4" r="24" fill="url(#top)"/>
+<circle cx="16.1" cy="-88.7" r="24" fill="url(#top)"/>
+<circle cx="68.8" cy="58.2" r="24" fill="url(#top)"/>
+<circle cx="-10.4" cy="37.2" r="24" fill="url(#top)"/>
+<circle cx="37.4" cy="-9.6" r="24" fill="url(#top)"/>
+<circle cx="-27" cy="-27.6" r="24" fill="url(#top)"/>
+<circle cx="-84.8" cy="28.8" r="24" fill="url(#top)"/>
+<circle cx="17.4" cy="-87.8" r="24" fill="url(#top)"/>
+<circle cx="-29.3" cy="-27" r="24" fill="url(#top)"/>
+<circle cx="67.4" cy="59" r="24" fill="url(#top)"/>
+<circle cx="-8.7" cy="38.9" r="24" fill="url(#top)"/>
+<circle cx="38.1" cy="-11.9" r="24" fill="url(#top)"/>
+<circle cx="-84.7" cy="27.2" r="24" fill="url(#top)"/>
+<circle cx="18.8" cy="-87" r="24" fill="url(#top)"/>
+<circle cx="65.9" cy="59.7" r="24" fill="url(#top)"/>
+<circle cx="-7" cy="40.6" r="24" fill="url(#top)"/>
+<circle cx="38.6" cy="-14.3" r="24" fill="url(#top)"/>
+<circle cx="-31.7" cy="-26.3" r="24" fill="url(#top)"/>
+<circle cx="-84.5" cy="25.6" r="24" fill="url(#top)"/>
+<circle cx="-34" cy="-25.6" r="24" fill="url(#top)"/>
+<circle cx="20.1" cy="-86" r="24" fill="url(#top)"/>
+<circle cx="64.4" cy="60.4" r="24" fill="url(#top)"/>
+<circle cx="-5.2" cy="42.2" r="24" fill="url(#top)"/>
+<circle cx="39.1" cy="-16.6" r="24" fill="url(#top)"/>
+<circle cx="62.9" cy="61" r="24" fill="url(#top)"/>
+<circle cx="-84.3" cy="24" r="24" fill="url(#top)"/>
+<circle cx="21.4" cy="-85" r="24" fill="url(#top)"/>
+<circle cx="-3.4" cy="43.8" r="24" fill="url(#top)"/>
+<circle cx="39.6" cy="-19" r="24" fill="url(#top)"/>
+<circle cx="-36.2" cy="-24.8" r="24" fill="url(#top)"/>
+<circle cx="-84" cy="22.3" r="24" fill="url(#top)"/>
+<circle cx="40" cy="-21.3" r="24" fill="url(#top)"/>
+<circle cx="61.3" cy="61.6" r="24" fill="url(#top)"/>
+<circle cx="-38.5" cy="-24" r="24" fill="url(#top)"/>
+<circle cx="22.7" cy="-83.9" r="24" fill="url(#top)"/>
+<circle cx="-1.5" cy="45.3" r="24" fill="url(#top)"/>
+<circle cx="59.7" cy="62.1" r="24" fill="url(#top)"/>
+<circle cx="-83.6" cy="20.7" r="24" fill="url(#top)"/>
+<circle cx="23.9" cy="-82.8" r="24" fill="url(#top)"/>
+<circle cx="0.3" cy="46.8" r="24" fill="url(#top)"/>
+<circle cx="40.3" cy="-23.7" r="24" fill="url(#top)"/>
+<circle cx="-40.7" cy="-23.1" r="24" fill="url(#top)"/>
+<circle cx="25.1" cy="-81.6" r="24" fill="url(#top)"/>
+<circle cx="40.6" cy="-26" r="24" fill="url(#top)"/>
+<circle cx="58.1" cy="62.5" r="24" fill="url(#top)"/>
+<circle cx="2.2" cy="48.2" r="24" fill="url(#top)"/>
+<circle cx="-83.2" cy="19" r="24" fill="url(#top)"/>
+<circle cx="-42.8" cy="-22.2" r="24" fill="url(#top)"/>
+<circle cx="56.4" cy="62.9" r="24" fill="url(#top)"/>
+<circle cx="4.1" cy="49.5" r="24" fill="url(#top)"/>
+<circle cx="-82.7" cy="17.4" r="24" fill="url(#top)"/>
+<circle cx="26.3" cy="-80.3" r="24" fill="url(#top)"/>
+<circle cx="40.8" cy="-28.4" r="24" fill="url(#top)"/>
+<circle cx="-45" cy="-21.2" r="24" fill="url(#top)"/>
+<circle cx="27.4" cy="-79" r="24" fill="url(#top)"/>
+<circle cx="6.1" cy="50.8" r="24" fill="url(#top)"/>
+<circle cx="54.7" cy="63.2" r="24" fill="url(#top)"/>
+<circle cx="41" cy="-30.7" r="24" fill="url(#top)"/>
+<circle cx="-82.1" cy="15.7" r="24" fill="url(#top)"/>
+<circle cx="-47.1" cy="-20.2" r="24" fill="url(#top)"/>
+<circle cx="-81.5" cy="14.1" r="24" fill="url(#top)"/>
+<circle cx="52.9" cy="63.5" r="24" fill="url(#top)"/>
+<circle cx="28.5" cy="-77.6" r="24" fill="url(#top)"/>
+<circle cx="8" cy="52.1" r="24" fill="url(#top)"/>
+<circle cx="41.1" cy="-33" r="24" fill="url(#top)"/>
+<circle cx="-49.1" cy="-19.1" r="24" fill="url(#top)"/>
+<circle cx="-80.7" cy="12.4" r="24" fill="url(#top)"/>
+<circle cx="29.6" cy="-76.1" r="24" fill="url(#top)"/>
+<circle cx="51.1" cy="63.7" r="24" fill="url(#top)"/>
+<circle cx="10" cy="53.3" r="24" fill="url(#top)"/>
+<circle cx="41.1" cy="-35.3" r="24" fill="url(#top)"/>
+<circle cx="-51.1" cy="-18" r="24" fill="url(#top)"/>
+<circle cx="30.6" cy="-74.6" r="24" fill="url(#top)"/>
+<circle cx="-80" cy="10.8" r="24" fill="url(#top)"/>
+<circle cx="-53.1" cy="-16.8" r="24" fill="url(#top)"/>
+<circle cx="49.3" cy="63.8" r="24" fill="url(#top)"/>
+<circle cx="12" cy="54.4" r="24" fill="url(#top)"/>
+<circle cx="41.1" cy="-37.5" r="24" fill="url(#top)"/>
+<circle cx="31.6" cy="-73.1" r="24" fill="url(#top)"/>
+<circle cx="-79.1" cy="9.2" r="24" fill="url(#top)"/>
+<circle cx="13.9" cy="55.5" r="24" fill="url(#top)"/>
+<circle cx="41.1" cy="-39.8" r="24" fill="url(#top)"/>
+<circle cx="-55" cy="-15.7" r="24" fill="url(#top)"/>
+<circle cx="47.5" cy="63.9" r="24" fill="url(#top)"/>
+<circle cx="-78.2" cy="7.5" r="24" fill="url(#top)"/>
+<circle cx="-56.9" cy="-14.4" r="24" fill="url(#top)"/>
+<circle cx="45.6" cy="63.9" r="24" fill="url(#top)"/>
+<circle cx="15.9" cy="56.5" r="24" fill="url(#top)"/>
+<circle cx="40.9" cy="-42" r="24" fill="url(#top)"/>
+<circle cx="32.6" cy="-71.5" r="24" fill="url(#top)"/>
+<circle cx="33.5" cy="-69.8" r="24" fill="url(#top)"/>
+<circle cx="-77.2" cy="5.9" r="24" fill="url(#top)"/>
+<circle cx="43.7" cy="63.9" r="24" fill="url(#top)"/>
+<circle cx="17.9" cy="57.4" r="24" fill="url(#top)"/>
+<circle cx="40.7" cy="-44.2" r="24" fill="url(#top)"/>
+<circle cx="-58.7" cy="-13.2" r="24" fill="url(#top)"/>
+<circle cx="-76.1" cy="4.3" r="24" fill="url(#top)"/>
+<circle cx="40.5" cy="-46.4" r="24" fill="url(#top)"/>
+<circle cx="41.8" cy="63.8" r="24" fill="url(#top)"/>
+<circle cx="-60.5" cy="-11.9" r="24" fill="url(#top)"/>
+<circle cx="34.3" cy="-68.1" r="24" fill="url(#top)"/>
+<circle cx="19.9" cy="58.3" r="24" fill="url(#top)"/>
+<circle cx="39.9" cy="63.6" r="24" fill="url(#top)"/>
+<circle cx="35.1" cy="-66.3" r="24" fill="url(#top)"/>
+<circle cx="-75" cy="2.7" r="24" fill="url(#top)"/>
+<circle cx="22" cy="59.1" r="24" fill="url(#top)"/>
+<circle cx="40.2" cy="-48.6" r="24" fill="url(#top)"/>
+<circle cx="-62.2" cy="-10.5" r="24" fill="url(#top)"/>
+<circle cx="35.9" cy="-64.5" r="24" fill="url(#top)"/>
+<circle cx="39.9" cy="-50.7" r="24" fill="url(#top)"/>
+<circle cx="37.9" cy="63.4" r="24" fill="url(#top)"/>
+<circle cx="24" cy="59.9" r="24" fill="url(#top)"/>
+<circle cx="-73.8" cy="1.2" r="24" fill="url(#top)"/>
+<circle cx="-63.8" cy="-9.2" r="24" fill="url(#top)"/>
+<circle cx="36" cy="63" r="24" fill="url(#top)"/>
+<circle cx="26" cy="60.6" r="24" fill="url(#top)"/>
+<circle cx="36.6" cy="-62.7" r="24" fill="url(#top)"/>
+<circle cx="-72.6" cy="-0.4" r="24" fill="url(#top)"/>
+<circle cx="39.4" cy="-52.8" r="24" fill="url(#top)"/>
+<circle cx="-65.4" cy="-7.8" r="24" fill="url(#top)"/>
+<circle cx="34" cy="62.7" r="24" fill="url(#top)"/>
+<circle cx="37.3" cy="-60.8" r="24" fill="url(#top)"/>
+<circle cx="28" cy="61.2" r="24" fill="url(#top)"/>
+<circle cx="39" cy="-54.8" r="24" fill="url(#top)"/>
+<circle cx="-71.3" cy="-1.9" r="24" fill="url(#top)"/>
+<circle cx="-67" cy="-6.3" r="24" fill="url(#top)"/>
+<circle cx="-69.9" cy="-3.4" r="24" fill="url(#top)"/>
+<circle cx="32" cy="62.2" r="24" fill="url(#top)"/>
+<circle cx="30" cy="61.7" r="24" fill="url(#top)"/>
+<circle cx="37.9" cy="-58.8" r="24" fill="url(#top)"/>
+<circle cx="38.5" cy="-56.9" r="24" fill="url(#top)"/>
+<circle cx="-68.5" cy="-4.9" r="24" fill="url(#top)"/>
 </g><g font-family="Arial, DejaVu Sans, sans-serif"><text x="54" y="71" font-size="21" letter-spacing="3" font-weight="bold" fill="#c3ff8c">FRONTEND DEVELOPER</text><text x="50" y="160" font-weight="bold" font-size="68" letter-spacing="-3" fill="#f3f6f7">Артур Аракелян</text><text x="54" y="224" font-size="27" fill="#c5d4de">React   ·   TypeScript   ·   Next.js</text></g></g></svg>
