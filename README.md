@@ -1,33 +1,27 @@
 ![Артур Аракелян — Frontend Developer · React, TypeScript, Next.js](./assets/profile-cover.svg)
 
-Создаю сайты и веб-приложения для малого бизнеса. Разрабатываю интерфейсы для клиентов и сотрудников — от формы бронирования до панели управления заказами.
+[Обсудить проект в Telegram](https://t.me/Arakellllll)　·　[Написать на почту](mailto:artur.arakelan.nvrsk@gmail.com)　·　[Демо Nutri Trade ↗](https://arakelan-artur-first-project-softle.vercel.app/)
 
-[Telegram](https://t.me/Arakellllll) · [Написать на почту](mailto:artur.arakelan.nvrsk@gmail.com)
+## Избранные работы
 
-## Избранные проекты
+| Проект | Что можно сделать | Технологии |
+| :--- | :--- | :--- |
+| **[London Route Transfers](https://github.com/ArakelanArtur/LONDON-ROUTE-TRANSFERS)** | Оформить трансфер на русском или английском языке. Для обработки заявок есть отдельная страница менеджера. | Next.js, TypeScript, NestJS |
+| **[Nutri Trade](https://github.com/ArakelanArtur/ArakelanArtur-First-project-softlex)** | Изучить ассортимент поставщика орехов и семян с телефона или компьютера. [Открыть сайт ↗](https://arakelan-artur-first-project-softle.vercel.app/) | HTML, CSS, JavaScript |
+| **[Chess](https://github.com/ArakelanArtur/Chess)** | Сыграть вдвоём за одним устройством. После загрузки игра работает офлайн. [Начать партию ↗](https://chess-seven-orcin.vercel.app/) | JavaScript, HTML, CSS |
 
-### [London Route Transfers](https://github.com/ArakelanArtur/LONDON-ROUTE-TRANSFERS)
+## В разработке · MELT
 
-Сайт для бронирования трансферов на русском и английском языках. Для пассажира — форма бронирования с проверкой данных, для менеджера — отдельная страница работы с заявками.
+Делаю интернет-витрину для кондитерской. Покупатель выбирает торт и начинку, добавляет десерты в корзину и указывает дату заказа. В личном кабинете можно следить за статусом.
 
-**Next.js · React · TypeScript · Tailwind CSS · NestJS**
+Для кондитера собрал панель, где виден состав заказа и можно уточнить цену и ответить клиенту.
 
-### [Nutri Trade](https://github.com/ArakelanArtur/ArakelanArtur-First-project-softlex)
-
-Адаптивный сайт поставщика орехов и семян. Представляет ассортимент компании оптовым покупателям, торговым сетям и ресторанам.
-
-**HTML · CSS · JavaScript**　[Открыть сайт ↗](https://arakelan-artur-first-project-softle.vercel.app/)
-
-### [Chess](https://github.com/ArakelanArtur/Chess)
-
-Шахматы для двух игроков на одном устройстве. После загрузки можно играть без интернета.
-
-**JavaScript · HTML · CSS**　[Сыграть ↗](https://chess-seven-orcin.vercel.app/)
+**React · TypeScript · Node.js · SQLite**　/　Локальная демоверсия
 
 <details>
-<summary>Ещё два учебных проекта</summary>
+<summary>Учебные и командные проекты</summary>
 
-- [Заметки](https://github.com/ArakelanArtur/FRONTEND) — создание, хранение и просмотр текстовых записей в браузере.
+- [Frontend](https://github.com/ArakelanArtur/FRONTEND) — совместный проект на производственной практике.
 - [Веб-анкета](https://github.com/ArakelanArtur/web-site-anketa) — сбор и обработка данных из формы.
 
 </details>
